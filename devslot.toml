@@ -1,0 +1,7 @@
+run = "pnpm run docs"
+
+[ports]
+extra = ["DOCS_PORT"]
+
+[web]
+port = "DOCS_PORT"
