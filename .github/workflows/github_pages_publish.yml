@@ -1,0 +1,98 @@
+name: Build and Publish the docs site to GitHub Pages
+
+on:
+  push:
+    branches:
+      - 'main'
+  workflow_dispatch:
+  # Manual runs also deploy main.
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: 'pages'
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          ref: main
+          fetch-depth: 0
+
+      - uses: actions/configure-pages@v5
+
+      - name: Resolve latest stable release tag
+        id: stable_release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: echo "tag=$(gh api repos/${{ github.repository }}/releases --jq '[.[] | select(.draft == false and .prerelease == false)][0].tag_name // "main"')" >> "$GITHUB_OUTPUT"
+
+      - name: Checkout latest stable release
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          ref: ${{ steps.stable_release.outputs.tag }}
+          path: stable
+
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+
+      - name: Setup Node
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .node-version
+          cache: 'pnpm'
+
+      - name: Install dependencies (stable)
+        working-directory: stable
+        run: pnpm install --frozen-lockfile
+
+      - name: Build the stable site
+        working-directory: stable
+        env:
+          SITE_BASE: /baregrid-ui/
+          SITE_CHANNEL: stable
+        run: |
+          pnpm run docs:build
+          cp -r site-dist ../pages
+
+      - name: Install dependencies (next)
+        run: pnpm install --frozen-lockfile
+
+      - name: Build the next site
+        env:
+          SITE_BASE: /baregrid-ui/next/
+          SITE_CHANNEL: next
+        run: |
+          pnpm run docs:build
+          cp -r site-dist pages/next
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+        with:
+          path: 'pages'
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        name: Deploy to GitHub Pages
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
+        with:
+          token: ${{ github.token }}
