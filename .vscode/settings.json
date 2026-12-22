@@ -1,0 +1,7 @@
+{
+	"editor.tabSize": 2,
+	"editor.insertSpaces": false,
+	"editor.detectIndentation": false,
+	"oxc.typeAware": true,
+	"editor.defaultFormatter": "oxc.oxc-vscode"
+}
