@@ -1,0 +1,215 @@
+[
+	{
+		"storyFile": "src/components/multi_combobox/multi_combobox.stories.tsx",
+		"property": "border-top-left-radius",
+		"before": "4px",
+		"after": "6px",
+		"reason": "Section 4.3: the MultiCombobox default radius goes from sm to md (control family for its field, floating family for its list), an intended change"
+	},
+	{
+		"storyFile": "src/components/multi_combobox/multi_combobox.stories.tsx",
+		"property": "border-top-right-radius",
+		"before": "4px",
+		"after": "6px",
+		"reason": "Section 4.3: the MultiCombobox default radius goes from sm to md (control family for its field, floating family for its list), an intended change"
+	},
+	{
+		"storyFile": "src/components/multi_combobox/multi_combobox.stories.tsx",
+		"property": "border-bottom-right-radius",
+		"before": "4px",
+		"after": "6px",
+		"reason": "Section 4.3: the MultiCombobox default radius goes from sm to md (control family for its field, floating family for its list), an intended change"
+	},
+	{
+		"storyFile": "src/components/multi_combobox/multi_combobox.stories.tsx",
+		"property": "border-bottom-left-radius",
+		"before": "4px",
+		"after": "6px",
+		"reason": "Section 4.3: the MultiCombobox default radius goes from sm to md (control family for its field, floating family for its list), an intended change"
+	},
+	{
+		"storyFile": "src/overview/overview.stories.tsx",
+		"property": "border-top-left-radius",
+		"before": "4px",
+		"after": "6px",
+		"reason": "Section 4.3: the MultiCombobox default radius goes from sm to md (control family for its field, floating family for its list), an intended change"
+	},
+	{
+		"storyFile": "src/overview/overview.stories.tsx",
+		"property": "border-top-right-radius",
+		"before": "4px",
+		"after": "6px",
+		"reason": "Section 4.3: the MultiCombobox default radius goes from sm to md (control family for its field, floating family for its list), an intended change"
+	},
+	{
+		"storyFile": "src/overview/overview.stories.tsx",
+		"property": "border-bottom-right-radius",
+		"before": "4px",
+		"after": "6px",
+		"reason": "Section 4.3: the MultiCombobox default radius goes from sm to md (control family for its field, floating family for its list), an intended change"
+	},
+	{
+		"storyFile": "src/overview/overview.stories.tsx",
+		"property": "border-bottom-left-radius",
+		"before": "4px",
+		"after": "6px",
+		"reason": "Section 4.3: the MultiCombobox default radius goes from sm to md (control family for its field, floating family for its list), an intended change"
+	},
+	{
+		"storyFile": "src/components/tooltip/tooltip.stories.tsx",
+		"property": "border-top-left-radius",
+		"before": "8px",
+		"after": "6px",
+		"reason": "Section 4.3: the Tooltip default radius goes from lg to md (floating family), an intended change"
+	},
+	{
+		"storyFile": "src/components/tooltip/tooltip.stories.tsx",
+		"property": "border-top-right-radius",
+		"before": "8px",
+		"after": "6px",
+		"reason": "Section 4.3: the Tooltip default radius goes from lg to md (floating family), an intended change"
+	},
+	{
+		"storyFile": "src/components/tooltip/tooltip.stories.tsx",
+		"property": "border-bottom-right-radius",
+		"before": "8px",
+		"after": "6px",
+		"reason": "Section 4.3: the Tooltip default radius goes from lg to md (floating family), an intended change"
+	},
+	{
+		"storyFile": "src/components/tooltip/tooltip.stories.tsx",
+		"property": "border-bottom-left-radius",
+		"before": "8px",
+		"after": "6px",
+		"reason": "Section 4.3: the Tooltip default radius goes from lg to md (floating family), an intended change"
+	},
+	{
+		"storyFile": "src/components/split_button/split_button.stories.tsx",
+		"property": "border-top-left-radius",
+		"before": "8px",
+		"after": "6px",
+		"reason": "Section 4.3: the Tooltip default radius goes from lg to md (floating family), an intended change (the tooltip shown by the SplitButton story)"
+	},
+	{
+		"storyFile": "src/components/split_button/split_button.stories.tsx",
+		"property": "border-top-right-radius",
+		"before": "8px",
+		"after": "6px",
+		"reason": "Section 4.3: the Tooltip default radius goes from lg to md (floating family), an intended change (the tooltip shown by the SplitButton story)"
+	},
+	{
+		"storyFile": "src/components/split_button/split_button.stories.tsx",
+		"property": "border-bottom-right-radius",
+		"before": "8px",
+		"after": "6px",
+		"reason": "Section 4.3: the Tooltip default radius goes from lg to md (floating family), an intended change (the tooltip shown by the SplitButton story)"
+	},
+	{
+		"storyFile": "src/components/split_button/split_button.stories.tsx",
+		"property": "border-bottom-left-radius",
+		"before": "8px",
+		"after": "6px",
+		"reason": "Section 4.3: the Tooltip default radius goes from lg to md (floating family), an intended change (the tooltip shown by the SplitButton story)"
+	},
+	{
+		"storyFile": "src/components/shared/radius_tokens.stories.tsx",
+		"kind": "story-only-in-head",
+		"reason": "Phase 3a: the stories that check that the style tokens drive the components, added after the baseline"
+	},
+	{
+		"storyFile": "src/components/shared/style_tokens.stories.tsx",
+		"kind": "story-only-in-head",
+		"reason": "Phase 3a: the stories that check that the style tokens drive the components, added after the baseline"
+	},
+	{
+		"storyFile": "src/components/select/select.stories.tsx",
+		"kind": "element-only-in-base",
+		"reason": "Section 4.10 (Q8): the native select of a styled Select now sits in a row with its chevron, a masked span (ms-icon-select-chevron): the select moves one level down and an element is added (its own styles are unchanged except display inline-block -> block and min-width auto, as a flex item)"
+	},
+	{
+		"storyFile": "src/components/select/select.stories.tsx",
+		"kind": "element-only-in-head",
+		"reason": "Section 4.10 (Q8): the native select of a styled Select now sits in a row with its chevron, a masked span (ms-icon-select-chevron): the select moves one level down and an element is added (its own styles are unchanged except display inline-block -> block and min-width auto, as a flex item)"
+	},
+	{
+		"storyFile": "src/overview/overview.stories.tsx",
+		"kind": "element-only-in-base",
+		"reason": "Section 4.10 (Q8): the native select of a styled Select now sits in a row with its chevron, a masked span (ms-icon-select-chevron): the select moves one level down and an element is added (its own styles are unchanged except display inline-block -> block and min-width auto, as a flex item)"
+	},
+	{
+		"storyFile": "src/overview/overview.stories.tsx",
+		"kind": "element-only-in-head",
+		"reason": "Section 4.10 (Q8): the native select of a styled Select now sits in a row with its chevron, a masked span (ms-icon-select-chevron): the select moves one level down and an element is added (its own styles are unchanged except display inline-block -> block and min-width auto, as a flex item)"
+	},
+	{
+		"storyFile": "src/components/shared/control_min_size.stories.tsx",
+		"kind": "element-only-in-base",
+		"reason": "Section 4.10 (Q8): the native select of a styled Select now sits in a row with its chevron, a masked span (ms-icon-select-chevron): the select moves one level down and an element is added (its own styles are unchanged except display inline-block -> block and min-width auto, as a flex item)"
+	},
+	{
+		"storyFile": "src/components/shared/control_min_size.stories.tsx",
+		"kind": "element-only-in-head",
+		"reason": "Section 4.10 (Q8): the native select of a styled Select now sits in a row with its chevron, a masked span (ms-icon-select-chevron): the select moves one level down and an element is added (its own styles are unchanged except display inline-block -> block and min-width auto, as a flex item)"
+	},
+	{
+		"storyFile": "src/components/shared/style_tokens.stories.tsx",
+		"kind": "element-only-in-base",
+		"reason": "Section 4.10 (Q8): the native select of a styled Select now sits in a row with its chevron, a masked span (ms-icon-select-chevron): the select moves one level down and an element is added (its own styles are unchanged except display inline-block -> block and min-width auto, as a flex item)"
+	},
+	{
+		"storyFile": "src/components/shared/style_tokens.stories.tsx",
+		"kind": "element-only-in-head",
+		"reason": "Section 4.10 (Q8): the native select of a styled Select now sits in a row with its chevron, a masked span (ms-icon-select-chevron): the select moves one level down and an element is added (its own styles are unchanged except display inline-block -> block and min-width auto, as a flex item)"
+	},
+	{
+		"storyFile": "src/components/checkbox/checkbox.stories.tsx",
+		"kind": "element-only-in-base",
+		"reason": "Section 4.10: the two inline checkbox SVGs (checkmark, dash) become the ms-icon-checkbox-check and ms-icon-checkbox-indeterminate masks on a span of the same 12px box and the same shape (the 18 other icons are pixel-identical, these two differ by at most 1/255 on 127 antialiased pixels)"
+	},
+	{
+		"storyFile": "src/components/checkbox/checkbox.stories.tsx",
+		"kind": "element-only-in-head",
+		"reason": "Section 4.10: the two inline checkbox SVGs (checkmark, dash) become the ms-icon-checkbox-check and ms-icon-checkbox-indeterminate masks on a span of the same 12px box and the same shape (the 18 other icons are pixel-identical, these two differ by at most 1/255 on 127 antialiased pixels)"
+	},
+	{
+		"storyFile": "src/components/checkbox_options/checkbox_options.stories.tsx",
+		"kind": "element-only-in-base",
+		"reason": "Section 4.10: the two inline checkbox SVGs (checkmark, dash) become the ms-icon-checkbox-check and ms-icon-checkbox-indeterminate masks on a span of the same 12px box and the same shape (the 18 other icons are pixel-identical, these two differ by at most 1/255 on 127 antialiased pixels)"
+	},
+	{
+		"storyFile": "src/components/checkbox_options/checkbox_options.stories.tsx",
+		"kind": "element-only-in-head",
+		"reason": "Section 4.10: the two inline checkbox SVGs (checkmark, dash) become the ms-icon-checkbox-check and ms-icon-checkbox-indeterminate masks on a span of the same 12px box and the same shape (the 18 other icons are pixel-identical, these two differ by at most 1/255 on 127 antialiased pixels)"
+	},
+	{
+		"storyFile": "src/components/radio_options/radio_options.stories.tsx",
+		"kind": "element-only-in-base",
+		"reason": "Section 4.10: the two inline checkbox SVGs (checkmark, dash) become the ms-icon-checkbox-check and ms-icon-checkbox-indeterminate masks on a span of the same 12px box and the same shape (the 18 other icons are pixel-identical, these two differ by at most 1/255 on 127 antialiased pixels)"
+	},
+	{
+		"storyFile": "src/components/radio_options/radio_options.stories.tsx",
+		"kind": "element-only-in-head",
+		"reason": "Section 4.10: the two inline checkbox SVGs (checkmark, dash) become the ms-icon-checkbox-check and ms-icon-checkbox-indeterminate masks on a span of the same 12px box and the same shape (the 18 other icons are pixel-identical, these two differ by at most 1/255 on 127 antialiased pixels)"
+	},
+	{
+		"storyFile": "src/components/tabs/tabs.stories.tsx",
+		"property": "animation-timing-function",
+		"before": "ease-out",
+		"after": "cubic-bezier(0, 0, 0.2, 1)",
+		"reason": "Section 4.8: the tab panel animation reads --ms-ease-out (cubic-bezier(0, 0, .2, 1)) instead of the CSS ease-out keyword, an intended default rendering change"
+	},
+	{
+		"storyFile": "src/overview/overview.stories.tsx",
+		"property": "animation-timing-function",
+		"before": "ease-out",
+		"after": "cubic-bezier(0, 0, 0.2, 1)",
+		"reason": "Section 4.8: the tab panel animation reads --ms-ease-out (cubic-bezier(0, 0, .2, 1)) instead of the CSS ease-out keyword, an intended default rendering change"
+	},
+	{
+		"storyFile": "src/components/shared/control_min_size.stories.tsx",
+		"property": "animation-timing-function",
+		"before": "ease-out",
+		"after": "cubic-bezier(0, 0, 0.2, 1)",
+		"reason": "Section 4.8: the tab panel animation reads --ms-ease-out (cubic-bezier(0, 0, .2, 1)) instead of the CSS ease-out keyword, an intended default rendering change"
+	}
+]
