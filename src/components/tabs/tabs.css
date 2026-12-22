@@ -1,0 +1,20 @@
+@keyframes ms-tabs-panel-in {
+	0% {
+		opacity: 0;
+		transform: translateY(var(--ms-enter-offset));
+	}
+	100% {
+		opacity: 1;
+		transform: translateY(0);
+	}
+}
+
+.ms-tabs-panel-inner {
+	animation: ms-tabs-panel-in var(--ms-duration-slow) var(--ms-ease-out);
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.ms-tabs-panel-inner {
+		animation: none;
+	}
+}
